@@ -56,4 +56,5 @@ is equivalent to
 Question: 
 * What is checks.msgs? It only appears twice in pylint.
 * Why use a decorator? It seems redundant. 
+* In BaseChecker, linter=None is the default. What does self.linter.add_message in add_message do? What is a linter?
 
