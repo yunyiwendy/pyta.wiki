@@ -51,5 +51,9 @@ is equivalent to
         def store_messages(visit_assign(self, node)):
             visit_assign.checks_msgs = 'assigning_to_self'
             return visit_assign()
-        return store_messages
+        return store_messages  
+
+Question: 
+* What is checks.msgs? It only appears twice in pylint.
+* Why use a decorator? It seems redundant. 
 
